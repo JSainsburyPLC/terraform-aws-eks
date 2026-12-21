@@ -32,6 +32,12 @@ variable "cluster_log_group_class" {
   type        = string
 }
 
+variable "cluster_log_costcentre_tag" {
+  description = "The cost centre tag to associate with the log group (overrides value in var.tags)."
+  type        = string
+  default     = ""
+}
+
 variable "cluster_name" {
   description = "Name of the EKS cluster. Also used as a prefix in names of related resources."
   type        = string
