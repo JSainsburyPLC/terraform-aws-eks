@@ -2,10 +2,17 @@
 <a name="unreleased"></a>
 ## [Unreleased]
 
+<a name="v11.5.0"></a>
+## [v11.5.0] - 2026-12-21
+### ✨ Features
+- [700a8a0](https://github.com/devopsmakers/terraform-aws-eks/commit/700a8a0) permit overriding costcentre tag for audit log group BOS-4786 ([#12](https://github.com/devopsmakers/terraform-aws-eks/issues/12))
+
+
 <a name="v11.4.0"></a>
 ## [v11.4.0] - 2026-11-13
 ### 🔧 Maintenance
 - [b287beb](https://github.com/devopsmakers/terraform-aws-eks/commit/b287beb) add scheduler selection - BOS-4611 ([#11](https://github.com/devopsmakers/terraform-aws-eks/issues/11))
+- **release:** [471abaa](https://github.com/devopsmakers/terraform-aws-eks/commit/471abaa) Update changelog for v11.4.0
 
 
 <a name="v11.3.1"></a>
@@ -188,7 +195,8 @@
 - [6338f6d](https://github.com/devopsmakers/terraform-aws-eks/commit/6338f6d) Initial commit
 
 
-[Unreleased]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.4.0...HEAD
+[Unreleased]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.5.0...HEAD
+[v11.5.0]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.4.0...v11.5.0
 [v11.4.0]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.3.1...v11.4.0
 [v11.3.1]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.3.0...v11.3.1
 [v11.3.0]: https://github.com/devopsmakers/terraform-aws-eks/compare/v11.2.3...v11.3.0
